@@ -1,0 +1,31 @@
+---
+slug: safe-solver
+title: Safe Solver
+date: 2026-04-01
+description: Many small actions per round leaning on Arbitrum finality for a responsive puzzle feel.
+---
+
+import GameEmbed from '@site/src/components/GameEmbed';
+
+{/* truncate */}
+
+<GameEmbed slug="safe-solver" title="Safe Solver" />
+
+Safe Solver is a puzzle game built around lots of small, fast moves. Where
+BlockKart cared about latency for one continuous loop, Safe Solver cares
+about the cost and shape of every individual click adding up.
+
+## Technical challenges
+
+### Arbitrum finality
+
+The same finality argument as BlockKart, but applied to a different shape
+of game. A puzzle that takes fifty inputs to solve is fifty chances to
+feel sluggish if settlement is slow.
+
+### Many simple actions
+
+Each move in Safe Solver is tiny. We talk through how we keep these moves
+cheap individually, how we batch where it makes sense, and how the
+contract validates a sequence without making the client wait between
+clicks.

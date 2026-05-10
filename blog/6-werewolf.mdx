@@ -1,0 +1,32 @@
+---
+slug: werewolf
+title: Werewolf
+date: 2026-06-01
+description: N-player social deduction with a host-facilitated flow tuned for performance at scale.
+---
+
+import GameEmbed from '@site/src/components/GameEmbed';
+
+{/* truncate */}
+
+<GameEmbed slug="werewolf" title="Werewolf" />
+
+Werewolf is the closer. It's an N-player social deduction game, which means
+every other game's "two players coordinating" answer no longer fits. This
+post is about what changes when the table gets bigger.
+
+## Technical challenges
+
+### Arbitrum finality
+
+Same building block as the previous entries: rounds advance fast enough
+that a table of seven players doesn't sit watching a spinner.
+
+### N-player game with a host-facilitated flow
+
+A fully peer-to-peer mental-poker-style protocol gets expensive once you
+have more than a couple of players. We use a host to drive the round —
+collecting commitments, ordering reveals, advancing phases — without
+giving the host the ability to lie about results. This is the section
+that ties the whole series together: every primitive from the earlier
+games shows up here in some form.

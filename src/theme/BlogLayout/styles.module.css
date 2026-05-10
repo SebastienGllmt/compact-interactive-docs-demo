@@ -1,0 +1,11 @@
+.main {
+  flex: 1 1 0%;
+  min-width: 0;
+  padding-left: var(--ifm-spacing-horizontal);
+  padding-right: var(--ifm-spacing-horizontal);
+  box-sizing: border-box;
+}
+
+.mainNoSidebar {
+  margin-left: calc(var(--ifm-spacing-horizontal) * 2);
+}
