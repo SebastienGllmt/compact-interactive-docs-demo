@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmy_website=self.webpackChunkmy_website||[]).push([["840"],{2437(e){e.exports=JSON.parse('{"metadata":{"permalink":"/compact-interactive-docs-demo/blog/page/6","page":6,"postsPerPage":1,"totalPages":6,"totalCount":6,"previousPage":"/compact-interactive-docs-demo/blog/page/5","blogDescription":"Blog","blogTitle":"Blog"}}')}}]);

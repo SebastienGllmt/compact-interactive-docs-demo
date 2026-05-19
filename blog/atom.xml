@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="atom.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog</id>
+    <title>Learn Compact with Games Blog</title>
+    <updated>2026-06-01T00:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog"/>
+    <subtitle>Learn Compact with Games Blog</subtitle>
+    <icon>https://sebastiengllmt.github.io/compact-interactive-docs-demo/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Werewolf]]></title>
+        <id>https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/werewolf</id>
+        <link href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/werewolf"/>
+        <updated>2026-06-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[N-player social deduction with a host-facilitated flow tuned for performance at scale.]]></summary>
+        <content type="html"><![CDATA[
+<div class="wrapper_HR5J"><div class="label_u3_I"><span class="labelLeft_ZPD0"><span class="labelTitle_yDoQ">Werewolf</span><span class="labelDot_sdds">·</span><span class="labelKind_Mixq">Live demonstration</span></span><span class="labelRight_z2F4"><span class="labelStatus_WxIV">● PLAYABLE</span><span class="labelDot_sdds">·</span><time class="date_Olo9" datetime="2026-06-01T00:00:00.000Z">June 1, 2026</time></span></div><iframe src="https://werewolf.midnight.fun/?game_frame=true" title="Werewolf game" class="frame_cDyI" style="height:600px" allow="fullscreen"></iframe><div class="caption_htAG"><span class="captionLeft_k6lD">click frame to play</span><span class="captionRight_jxDn">how it was built ↓</span></div></div>
+<p>A game of betrayal, vote out the werewolf at the round table before they eliminate the group. N-player social deduction with a host-facilitated flow tuned for performance at scale.</p>
+<aside class="wrapper_oRlc" role="complementary"><div class="label_Yi32">◇ Note · Community</div><div class="body_G7uQ"><p class="message_TWsg">Have questions about the techniques in this post? Drop into the Midnight Discord — happy to talk it through.</p><a class="action_cOUd" href="https://discord.com/invite/midnightnetwork" target="_blank" rel="noopener noreferrer">Join Midnight Discord →</a></div></aside>
+<p>On-chain voting and secret role assignment.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="technical-challenges">Technical challenges<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/werewolf#technical-challenges" class="hash-link" aria-label="Direct link to Technical challenges" title="Direct link to Technical challenges" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="arbitrum-finality">Arbitrum finality<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/werewolf#arbitrum-finality" class="hash-link" aria-label="Direct link to Arbitrum finality" title="Direct link to Arbitrum finality" translate="no">​</a></h3>
+<p>Same building block as the previous entries: rounds advance fast enough
+that a table of seven players doesn't sit watching a spinner.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="n-player-game-with-a-host-facilitated-flow">N-player game with a host-facilitated flow<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/werewolf#n-player-game-with-a-host-facilitated-flow" class="hash-link" aria-label="Direct link to N-player game with a host-facilitated flow" title="Direct link to N-player game with a host-facilitated flow" translate="no">​</a></h3>
+<p>A fully peer-to-peer mental-poker-style protocol gets expensive once you
+have more than a couple of players. We use a host to drive the round —
+collecting commitments, ordering reveals, advancing phases — without
+giving the host the ability to lie about results. This is the section
+that ties the whole series together: every primitive from the earlier
+games shows up here in some form.</p>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Go Fish]]></title>
+        <id>https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/go-fish</id>
+        <link href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/go-fish"/>
+        <updated>2026-05-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Mental poker and MPC-style card shuffling, with a private key fed directly into circuits.]]></summary>
+        <content type="html"><![CDATA[
+<div class="wrapper_HR5J"><div class="label_u3_I"><span class="labelLeft_ZPD0"><span class="labelTitle_yDoQ">Go Fish</span><span class="labelDot_sdds">·</span><span class="labelKind_Mixq">Live demonstration</span></span><span class="labelRight_z2F4"><span class="labelStatus_WxIV">● PLAYABLE</span><span class="labelDot_sdds">·</span><time class="date_Olo9" datetime="2026-05-01T00:00:00.000Z">May 1, 2026</time></span></div><iframe src="https://gofish.midnight.fun/?game_frame=true" title="Go Fish game" class="frame_cDyI" style="height:600px" allow="fullscreen"></iframe><div class="caption_htAG"><span class="captionLeft_k6lD">click frame to play</span><span class="captionRight_jxDn">how it was built ↓</span></div></div>
+<p>The classic social card game where you trawl for matching cards in your opponent’s deck. Mental poker and MPC-style card shuffling for a simple card game.</p>
+<aside class="wrapper_oRlc" role="complementary"><div class="label_Yi32">◇ Note · Community</div><div class="body_G7uQ"><p class="message_TWsg">Have questions about the techniques in this post? Drop into the Midnight Discord — happy to talk it through.</p><a class="action_cOUd" href="https://discord.com/invite/midnightnetwork" target="_blank" rel="noopener noreferrer">Join Midnight Discord →</a></div></aside>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="technical-challenges">Technical challenges<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/go-fish#technical-challenges" class="hash-link" aria-label="Direct link to Technical challenges" title="Direct link to Technical challenges" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="arbitrum-finality">Arbitrum finality<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/go-fish#arbitrum-finality" class="hash-link" aria-label="Direct link to Arbitrum finality" title="Direct link to Arbitrum finality" translate="no">​</a></h3>
+<p>Card games tolerate more latency than racing, but each turn still has a
+hard moment of truth (a draw, a reveal). Fast finality keeps those
+moments from feeling like waiting on the network.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="card-shuffling">Card shuffling<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/go-fish#card-shuffling" class="hash-link" aria-label="Direct link to Card shuffling" title="Direct link to Card shuffling" translate="no">​</a></h3>
+<p>Neither player can be trusted to shuffle alone. We walk through how the
+deck is produced collaboratively so neither side knows the order until
+cards are revealed.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="mental-poker">Mental poker<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/go-fish#mental-poker" class="hash-link" aria-label="Direct link to Mental poker" title="Direct link to Mental poker" translate="no">​</a></h3>
+<p>Mental poker is the broader name for the protocol family that makes the
+above work. This section is the conceptual core of the post — what it
+guarantees, what it doesn't, and where the implementation lives.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="two-player-today-mpc-to-scale">Two-player today, MPC to scale<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/go-fish#two-player-today-mpc-to-scale" class="hash-link" aria-label="Direct link to Two-player today, MPC to scale" title="Direct link to Two-player today, MPC to scale" translate="no">​</a></h3>
+<p>Two players is the setting where mental poker is most ergonomic. We sketch
+where MPC takes over once you want more players at the table, and what
+that costs.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="private-key-as-a-circuit-input">Private key as a circuit input<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/go-fish#private-key-as-a-circuit-input" class="hash-link" aria-label="Direct link to Private key as a circuit input" title="Direct link to Private key as a circuit input" translate="no">​</a></h3>
+<p>A player's secret material gets passed straight into the circuit as a
+private input, never to the network. This section is short but worth
+spelling out — it's the pattern most readers will reuse.</p>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Safe Solver]]></title>
+        <id>https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/safe-solver</id>
+        <link href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/safe-solver"/>
+        <updated>2026-04-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Many small actions per round leaning on Arbitrum finality for a responsive puzzle feel.]]></summary>
+        <content type="html"><![CDATA[
+<div class="wrapper_HR5J"><div class="label_u3_I"><span class="labelLeft_ZPD0"><span class="labelTitle_yDoQ">Safe Solver</span><span class="labelDot_sdds">·</span><span class="labelKind_Mixq">Live demonstration</span></span><span class="labelRight_z2F4"><span class="labelStatus_WxIV">● PLAYABLE</span><span class="labelDot_sdds">·</span><time class="date_Olo9" datetime="2026-04-01T00:00:00.000Z">April 1, 2026</time></span></div><iframe src="https://safesolver.midnight.fun/?game_frame=true" title="Safe Solver game" class="frame_cDyI" style="height:600px" allow="fullscreen"></iframe><div class="caption_htAG"><span class="captionLeft_k6lD">click frame to play</span><span class="captionRight_jxDn">how it was built ↓</span></div></div>
+<p>Press your luck to find the loot without triggering an alarm to multiply your score. Many small onchain actions per round leaning on Arbitrum finality for a responsive feel.</p>
+<aside class="wrapper_oRlc" role="complementary"><div class="label_Yi32">◇ Note · Community</div><div class="body_G7uQ"><p class="message_TWsg">Have questions about the techniques in this post? Drop into the Midnight Discord — happy to talk it through.</p><a class="action_cOUd" href="https://discord.com/invite/midnightnetwork" target="_blank" rel="noopener noreferrer">Join Midnight Discord →</a></div></aside>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="technical-challenges">Technical challenges<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/safe-solver#technical-challenges" class="hash-link" aria-label="Direct link to Technical challenges" title="Direct link to Technical challenges" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="arbitrum-finality">Arbitrum finality<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/safe-solver#arbitrum-finality" class="hash-link" aria-label="Direct link to Arbitrum finality" title="Direct link to Arbitrum finality" translate="no">​</a></h3>
+<p>The same finality argument as BlockKart, but applied to a different shape
+of game. A puzzle that takes fifty inputs to solve is fifty chances to
+feel sluggish if settlement is slow.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="many-simple-actions">Many simple actions<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/safe-solver#many-simple-actions" class="hash-link" aria-label="Direct link to Many simple actions" title="Direct link to Many simple actions" translate="no">​</a></h3>
+<p>Each move in Safe Solver is tiny. We talk through how we keep these moves
+cheap individually, how we batch where it makes sense, and how the
+contract validates a sequence without making the client wait between
+clicks.</p>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[BlockKart]]></title>
+        <id>https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/blockkart</id>
+        <link href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/blockkart"/>
+        <updated>2026-03-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Arbitrum finality plus an effect stream to keep the racing loop snappy, with a global leaderboard.]]></summary>
+        <content type="html"><![CDATA[
+<div class="wrapper_HR5J"><div class="label_u3_I"><span class="labelLeft_ZPD0"><span class="labelTitle_yDoQ">BlockKart</span><span class="labelDot_sdds">·</span><span class="labelKind_Mixq">Live demonstration</span></span><span class="labelRight_z2F4"><span class="labelStatus_WxIV">● PLAYABLE</span><span class="labelDot_sdds">·</span><time class="date_Olo9" datetime="2026-03-01T00:00:00.000Z">March 1, 2026</time></span></div><iframe src="https://blockkart.paimastudios.com/?game_frame=true" title="BlockKart game" class="frame_cDyI" style="height:600px" allow="fullscreen"></iframe><div class="caption_htAG"><span class="captionLeft_k6lD">click frame to play</span><span class="captionRight_jxDn">how it was built ↓</span></div></div>
+<p>A fast-paced racing simulator where you compete for the top spot. Combining Midnight with Arbitrum finality to build a snappy racing loop with an onchain leaderboard.</p>
+<aside class="wrapper_oRlc" role="complementary"><div class="label_Yi32">◇ Note · Community</div><div class="body_G7uQ"><p class="message_TWsg">Have questions about the techniques in this post? Drop into the Midnight Discord — happy to talk it through.</p><a class="action_cOUd" href="https://discord.com/invite/midnightnetwork" target="_blank" rel="noopener noreferrer">Join Midnight Discord →</a></div></aside>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="technical-challenges">Technical challenges<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/blockkart#technical-challenges" class="hash-link" aria-label="Direct link to Technical challenges" title="Direct link to Technical challenges" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="arbitrum-for-faster-finality">Arbitrum for faster finality<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/blockkart#arbitrum-for-faster-finality" class="hash-link" aria-label="Direct link to Arbitrum for faster finality" title="Direct link to Arbitrum for faster finality" translate="no">​</a></h3>
+<p>We settle on Arbitrum to shorten the gap between input and confirmed
+result. We compare what the racing loop felt like before and after the
+switch.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="effect-stream-usage">Effect stream usage<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/blockkart#effect-stream-usage" class="hash-link" aria-label="Direct link to Effect stream usage" title="Direct link to Effect stream usage" translate="no">​</a></h3>
+<p>The contract emits a stream of effects the client consumes as they land.
+This section walks through how the client renders optimistically, how it
+reconciles when the stream catches up, and what happens when they
+disagree.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-simple-leaderboard">A simple leaderboard<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/blockkart#a-simple-leaderboard" class="hash-link" aria-label="Direct link to A simple leaderboard" title="Direct link to A simple leaderboard" translate="no">​</a></h3>
+<p>Once finality is fast enough, the leaderboard mostly takes care of
+itself — every finished race writes a result and the board reads from
+that. We cover the schema and the few edge cases that still need care
+(disconnects, ties, replays).</p>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dust to Dust]]></title>
+        <id>https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/dust-to-dust</id>
+        <link href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/dust-to-dust"/>
+        <updated>2026-02-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Time-based quests, tradeable characters, and witness functions powering a Phaser-driven world.]]></summary>
+        <content type="html"><![CDATA[
+<div class="wrapper_HR5J"><div class="label_u3_I"><span class="labelLeft_ZPD0"><span class="labelTitle_yDoQ">Dust to Dust</span><span class="labelDot_sdds">·</span><span class="labelKind_Mixq">Live demonstration</span></span><span class="labelRight_z2F4"><span class="labelStatus_WxIV">● PLAYABLE</span><span class="labelDot_sdds">·</span><time class="date_Olo9" datetime="2026-02-01T00:00:00.000Z">February 1, 2026</time></span></div><iframe src="https://dust2dust.midnight.fun/?game_frame=true" title="Dust to Dust game" class="frame_cDyI" style="height:600px" allow="fullscreen"></iframe><div class="caption_htAG"><span class="captionLeft_k6lD">click frame to play</span><span class="captionRight_jxDn">how it was built ↓</span></div></div>
+<p>Time-based quests with tradeable characters. Build your deck of characters to battle through dungeons.</p>
+<aside class="wrapper_oRlc" role="complementary"><div class="label_Yi32">◇ Note · Community</div><div class="body_G7uQ"><p class="message_TWsg">Have questions about the techniques in this post? Drop into the Midnight Discord — happy to talk it through.</p><a class="action_cOUd" href="https://discord.com/invite/midnightnetwork" target="_blank" rel="noopener noreferrer">Join Midnight Discord →</a></div></aside>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="technical-challenges">Technical challenges<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/dust-to-dust#technical-challenges" class="hash-link" aria-label="Direct link to Technical challenges" title="Direct link to Technical challenges" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="time-based-quests">Time-based quests<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/dust-to-dust#time-based-quests" class="hash-link" aria-label="Direct link to Time-based quests" title="Direct link to Time-based quests" translate="no">​</a></h3>
+<p>Quests open and close on real elapsed time, not just on player action. We
+walk through how we anchor "now" in a way both the game and the contract
+agree on, and how we keep the UI honest when the player's clock disagrees
+with the chain.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="tradeable-characters-via-the-offer-file-system">Tradeable characters via the offer file system<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/dust-to-dust#tradeable-characters-via-the-offer-file-system" class="hash-link" aria-label="Direct link to Tradeable characters via the offer file system" title="Direct link to Tradeable characters via the offer file system" translate="no">​</a></h3>
+<p>Trades happen between two players who don't trust each other. We use an
+offer file flow so each side can publish, inspect, and accept proposals
+without ever putting an asset at risk mid-trade.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="witness-functions">Witness functions<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/dust-to-dust#witness-functions" class="hash-link" aria-label="Direct link to Witness functions" title="Direct link to Witness functions" translate="no">​</a></h3>
+<p>Witness functions let the contract consume private inputs the player
+already has, without leaking them. This section is the longest one in the
+post — it's the first time in the series we use the primitive that defines
+much of what comes next.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="building-on-phaser">Building on Phaser<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/dust-to-dust#building-on-phaser" class="hash-link" aria-label="Direct link to Building on Phaser" title="Direct link to Building on Phaser" translate="no">​</a></h3>
+<p>Phaser handles rendering, input, and the tilemap. We cover how we wire its
+scene system into the contract calls without making either side care too
+much about the other.</p>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kachina]]></title>
+        <id>https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/kachina</id>
+        <link href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/kachina"/>
+        <updated>2026-01-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Browser-native gameplay with sponsored transactions, commit-reveal moves, and a shared lobby.]]></summary>
+        <content type="html"><![CDATA[
+<div class="wrapper_HR5J"><div class="label_u3_I"><span class="labelLeft_ZPD0"><span class="labelTitle_yDoQ">Kachina</span><span class="labelDot_sdds">·</span><span class="labelKind_Mixq">Live demonstration</span></span><span class="labelRight_z2F4"><span class="labelStatus_WxIV">● PLAYABLE</span><span class="labelDot_sdds">·</span><time class="date_Olo9" datetime="2026-01-01T00:00:00.000Z">January 1, 2026</time></span></div><iframe src="https://kachina.midnight.fun/?game_frame=true" title="Kachina game" class="frame_cDyI" style="height:600px" allow="fullscreen"></iframe><div class="caption_htAG"><span class="captionLeft_k6lD">click frame to play</span><span class="captionRight_jxDn">how it was built ↓</span></div></div>
+<p>Build a team of fighters in a tactical, head-to-head battleground.</p>
+<aside class="wrapper_oRlc" role="complementary"><div class="label_Yi32">◇ Note · Community</div><div class="body_G7uQ"><p class="message_TWsg">Have questions about the techniques in this post? Drop into the Midnight Discord — happy to talk it through.</p><a class="action_cOUd" href="https://discord.com/invite/midnightnetwork" target="_blank" rel="noopener noreferrer">Join Midnight Discord →</a></div></aside>
+<p>Browser-native gameplay with sponsored transactions, commit-reveal moves, and a shared lobby.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="technical-challenges">Technical challenges<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/kachina#technical-challenges" class="hash-link" aria-label="Direct link to Technical challenges" title="Direct link to Technical challenges" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="playing-in-the-browser-via-webassembly">Playing in the browser via WebAssembly<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/kachina#playing-in-the-browser-via-webassembly" class="hash-link" aria-label="Direct link to Playing in the browser via WebAssembly" title="Direct link to Playing in the browser via WebAssembly" translate="no">​</a></h3>
+<p>Midnight proving typically happens on the desktop or servers using a <a href="https://docs.midnight.network/relnotes/proof-server" target="_blank" rel="noopener noreferrer" class="">Proof Server</a>.
+While operating a proof server on your computer gives you the best performance, web3 users are often hesitant to install software on their local machines for security reasons.
+Typically, this is intead solves by having dApps run proof servers on behalf of their users (the dApp author swallows the computation cost). For DeFi, which every operation pays fees to cover dApp operational costs, this makes sense. However, for games where there are many small transactions (each with low financial value yet potentially high compute cost such as submitting a move to a game), it is usually not financially viable for the dApp author to cover the compute costs.
+Therefore, for games, it's cruical that we allow for users to generate proofs client-side <em>directly in their browser</em> (no need to download anything).</p>
+<p>To achieve this, we compile the circuits using <a href="https://webassembly.org/" target="_blank" rel="noopener noreferrer" class="">WebAssembly</a>. Notably, in this game, we achieve this using the <a href="https://www.npmjs.com/package/@paima/midnight-wasm-prover" target="_blank" rel="noopener noreferrer" class="">@paima/midnight-wasm-prover</a> package.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-do-we-connect-wasm-into-the-dapp">How do we connect Wasm into the dApp<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/kachina#how-do-we-connect-wasm-into-the-dapp" class="hash-link" aria-label="Direct link to How do we connect Wasm into the dApp" title="Direct link to How do we connect Wasm into the dApp" translate="no">​</a></h4>
+<p>This ensures</p>
+<ul>
+<li class="">Fastest proving speeds</li>
+<li class="">Largest</li>
+</ul>
+<p>The Compact runtime runs directly in the browser through WebAssembly. This
+section walks through what we ship to the client, how we keep the bundle
+small, and the constraints that pushed us toward a WASM-first build.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="transaction-sponsorship">Transaction sponsorship<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/kachina#transaction-sponsorship" class="hash-link" aria-label="Direct link to Transaction sponsorship" title="Direct link to Transaction sponsorship" translate="no">​</a></h3>
+<p>Asking a new player to fund a wallet before their first move kills
+onboarding. We cover the gas for player actions on the server side so the
+game feels free at the point of use, while moves still settle on-chain.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="commit-reveal-moves">Commit-reveal moves<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/kachina#commit-reveal-moves" class="hash-link" aria-label="Direct link to Commit-reveal moves" title="Direct link to Commit-reveal moves" translate="no">​</a></h3>
+<p>Players commit to a move first and reveal it later, so opponents can't react
+to information they shouldn't see yet. We treat this as a stepping stone:
+later games in the series replace it with stronger privacy primitives.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="lobby-system-and-global-state">Lobby system and global state<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/kachina#lobby-system-and-global-state" class="hash-link" aria-label="Direct link to Lobby system and global state" title="Direct link to Lobby system and global state" translate="no">​</a></h3>
+<p>A lobby has to coordinate multiple players without each one sliding out of
+sync. We model the lobby as global state and discuss how matches are opened,
+joined, and finalized.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="game-engine-and-codebase">Game engine and codebase<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/kachina#game-engine-and-codebase" class="hash-link" aria-label="Direct link to Game engine and codebase" title="Direct link to Game engine and codebase" translate="no">​</a></h3>
+<p>Notes on the engine choice and a pointer to the public source for readers
+who want to dig in.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="matchmaking">Matchmaking<a href="https://sebastiengllmt.github.io/compact-interactive-docs-demo/blog/kachina#matchmaking" class="hash-link" aria-label="Direct link to Matchmaking" title="Direct link to Matchmaking" translate="no">​</a></h3>]]></content>
+    </entry>
+</feed>

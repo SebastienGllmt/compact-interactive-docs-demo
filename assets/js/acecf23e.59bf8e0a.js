@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmy_website=self.webpackChunkmy_website||[]).push([["220"],{1912(e){e.exports=JSON.parse('{"blogBasePath":"/compact-interactive-docs-demo/blog","blogTitle":"Blog","authorsListPath":"/compact-interactive-docs-demo/blog/authors"}')}}]);
