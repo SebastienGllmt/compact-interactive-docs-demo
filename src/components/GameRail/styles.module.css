@@ -11,28 +11,103 @@
   min-height: 0;
   display: flex;
   flex-direction: column;
-  border: 1px solid var(--ifm-color-emphasis-300);
-  border-radius: 8px;
+  border: 1px solid var(--cyano-paper-trace);
+  border-radius: 2px;
   overflow: hidden;
-  background: var(--ifm-background-surface-color);
+  background: rgba(244, 249, 251, 0.03);
 }
 
 .label {
   flex: 0 0 auto;
   padding: 0.5rem 0.75rem;
-  font-size: 0.78rem;
-  font-weight: 600;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.72rem;
+  font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--ifm-color-emphasis-700);
-  background: var(--ifm-color-emphasis-100);
-  border-bottom: 1px solid var(--ifm-color-emphasis-300);
+  letter-spacing: 0.18em;
+  color: var(--cyano-amber);
+  background: rgba(244, 249, 251, 0.04);
+  border-bottom: 1px dashed var(--cyano-paper-trace);
 }
 
-.frame {
+.body {
   flex: 1 1 0;
   min-height: 0;
-  width: 100%;
-  border: 0;
-  display: block;
+  overflow-y: auto;
+  font-family: var(--ifm-font-family-monospace);
+}
+
+.status {
+  padding: 0.6rem 0.75rem;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--cyano-paper-faint);
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0.25rem 0;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.3rem 0.75rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  border-bottom: 1px dashed rgba(244, 249, 251, 0.07);
+}
+.row:last-child {
+  border-bottom: 0;
+}
+
+.rank {
+  color: var(--cyano-paper-faint);
+  font-variant-numeric: tabular-nums;
+}
+
+.player {
+  color: var(--cyano-paper-soft);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.score {
+  color: var(--cyano-amber);
+  font-variant-numeric: tabular-nums;
+}
+
+.achievement {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  border-bottom: 1px dashed rgba(244, 249, 251, 0.07);
+}
+.achievement:last-child {
+  border-bottom: 0;
+}
+
+.glyph {
+  color: var(--cyano-amber);
+}
+
+.achievementName {
+  color: var(--cyano-paper-soft);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.percent {
+  color: var(--cyano-paper-faint);
+  font-variant-numeric: tabular-nums;
 }

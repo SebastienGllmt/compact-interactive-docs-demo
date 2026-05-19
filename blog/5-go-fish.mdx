@@ -3,17 +3,17 @@ slug: go-fish
 title: Go Fish
 date: 2026-05-01
 description: Mental poker and MPC-style card shuffling, with a private key fed directly into circuits.
+leaderboardUrl: https://api-gofish.midnight.fun/metrics/leaderboard?limit=10&offset=0
+achievementsUrl: https://api-gofish.midnight.fun/metrics
 ---
 
 import GameEmbed from '@site/src/components/GameEmbed';
 
 {/* truncate */}
 
-<GameEmbed slug="go-fish" title="Go Fish" />
+<GameEmbed slug="go-fish" title="Go Fish" src="https://gofish.midnight.fun/?game_frame=true" />
 
-Go Fish is the entry where the privacy story has to actually hold up.
-Card games only work if your opponent doesn't know your hand and the deck
-isn't stacked — and "trust the server" isn't an answer we want to ship.
+The classic social card game where you trawl for matching cards in your opponent’s deck. Mental poker and MPC-style card shuffling for a simple card game.
 
 ## Technical challenges
 

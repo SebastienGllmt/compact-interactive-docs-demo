@@ -1,10 +1,11 @@
 import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import remarkDiscordCTA from './src/plugins/remark-discord-cta.mjs';
 
 const config: Config = {
   title: 'Learn Compact with Games',
-  tagline: 'Build your way through Compact, one game at a time',
+  tagline: 'Learn tricks to build consumer applications, one game at a time',
   favicon: 'img/favicon.ico',
 
   future: {
@@ -28,6 +29,7 @@ const config: Config = {
         docs: false,
         blog: {
           postsPerPage: 1,
+          blogSidebarCount: 'ALL',
           showReadingTime: false,
           feedOptions: {
             type: ['rss', 'atom'],
@@ -36,6 +38,7 @@ const config: Config = {
           onInlineTags: 'warn',
           onInlineAuthors: 'ignore',
           onUntruncatedBlogPosts: 'warn',
+          remarkPlugins: [remarkDiscordCTA],
         },
         theme: {
           customCss: './src/css/custom.css',
@@ -47,25 +50,35 @@ const config: Config = {
   themeConfig: {
     image: 'img/docusaurus-social-card.jpg',
     colorMode: {
-      respectPrefersColorScheme: true,
+      defaultMode: 'dark',
+      disableSwitch: true,
+      respectPrefersColorScheme: false,
     },
     navbar: {
       title: 'Learn Compact with Games',
       logo: {
         alt: 'Learn Compact with Games',
-        src: 'img/logo.svg',
+        src: 'img/midnight-logo.svg',
       },
       items: [
         {to: '/', label: 'Games', position: 'left'},
       ],
     },
     footer: {
-      style: 'dark',
       links: [
         {
           title: 'Series',
           items: [
             {label: 'Games', to: '/'},
+          ],
+        },
+        {
+          title: 'Community',
+          items: [
+            {
+              label: 'Midnight Discord',
+              href: 'https://discord.com/invite/midnightnetwork',
+            },
           ],
         },
       ],

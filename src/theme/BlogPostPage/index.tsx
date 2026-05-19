@@ -23,9 +23,15 @@ function BlogPostRightRail(): ReactNode {
   if (!slug) {
     return null;
   }
+  const leaderboardUrl = metadata.frontMatter.leaderboardUrl as string | undefined;
+  const achievementsUrl = metadata.frontMatter.achievementsUrl as string | undefined;
   return (
     <div className={styles.rail}>
-      <GameRail slug={slug} />
+      <GameRail
+        slug={slug}
+        leaderboardUrl={leaderboardUrl}
+        achievementsUrl={achievementsUrl}
+      />
     </div>
   );
 }

@@ -3,31 +3,48 @@ slug: kachina
 title: Kachina
 date: 2026-01-01
 description: Browser-native gameplay with sponsored transactions, commit-reveal moves, and a shared lobby.
+leaderboardUrl: https://api-kachina.midnight.fun/metrics/leaderboard?limit=10&offset=0
+achievementsUrl: https://api-kachina.midnight.fun/metrics
 ---
 
 import GameEmbed from '@site/src/components/GameEmbed';
 
 {/* truncate */}
 
-<GameEmbed slug="kachina" title="Kachina" />
+<GameEmbed slug="kachina" title="Kachina" src="https://kachina.midnight.fun/?game_frame=true" />
 
-Kachina is the first stop on the tour. The goal of this entry is to get a real
-game running end-to-end while keeping the player's experience close to a
-traditional web game — no wallet popups for every move, no install step.
+Build a team of fighters in a tactical, head-to-head battleground.
+
+Browser-native gameplay with sponsored transactions, commit-reveal moves, and a shared lobby.
 
 ## Technical challenges
+
+### Playing in the browser via WebAssembly
+
+Midnight proving typically happens on the desktop or servers using a [Proof Server](https://docs.midnight.network/relnotes/proof-server).
+While operating a proof server on your computer gives you the best performance, web3 users are often hesitant to install software on their local machines for security reasons.
+Typically, this is intead solves by having dApps run proof servers on behalf of their users (the dApp author swallows the computation cost). For DeFi, which every operation pays fees to cover dApp operational costs, this makes sense. However, for games where there are many small transactions (each with low financial value yet potentially high compute cost such as submitting a move to a game), it is usually not financially viable for the dApp author to cover the compute costs.
+Therefore, for games, it's cruical that we allow for users to generate proofs client-side *directly in their browser* (no need to download anything).
+
+To achieve this, we compile the circuits using [WebAssembly](https://webassembly.org/). Notably, in this game, we achieve this using the [@paima/midnight-wasm-prover](https://www.npmjs.com/package/@paima/midnight-wasm-prover) package.
+
+#### How do we connect Wasm into the dApp
+
+
+
+This ensures
+- Fastest proving speeds
+- Largest
+
+The Compact runtime runs directly in the browser through WebAssembly. This
+section walks through what we ship to the client, how we keep the bundle
+small, and the constraints that pushed us toward a WASM-first build.
 
 ### Transaction sponsorship
 
 Asking a new player to fund a wallet before their first move kills
 onboarding. We cover the gas for player actions on the server side so the
 game feels free at the point of use, while moves still settle on-chain.
-
-### Playing in the browser via WebAssembly
-
-The Compact runtime runs directly in the browser through WebAssembly. This
-section walks through what we ship to the client, how we keep the bundle
-small, and the constraints that pushed us toward a WASM-first build.
 
 ### Commit-reveal moves
 
@@ -45,3 +62,6 @@ joined, and finalized.
 
 Notes on the engine choice and a pointer to the public source for readers
 who want to dig in.
+
+### Matchmaking
+

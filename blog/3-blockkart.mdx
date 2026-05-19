@@ -3,18 +3,17 @@ slug: blockkart
 title: BlockKart
 date: 2026-03-01
 description: Arbitrum finality plus an effect stream to keep the racing loop snappy, with a global leaderboard.
+leaderboardUrl: https://api-blockkart.paimastudios.com/metrics/leaderboard?limit=10&offset=0
+achievementsUrl: https://api-blockkart.paimastudios.com/metrics
 ---
 
 import GameEmbed from '@site/src/components/GameEmbed';
 
 {/* truncate */}
 
-<GameEmbed slug="blockkart" title="BlockKart" />
+<GameEmbed slug="blockkart" title="BlockKart" src="https://blockkart.paimastudios.com/?game_frame=true" />
 
-BlockKart is a racing game, which makes it the first entry in the series
-where latency is not negotiable. A move that lands a second late is a move
-that already lost the race. This post is about the choices that keep the
-loop tight without giving up settlement guarantees.
+A fast-paced racing simulator where you compete for the top spot. Combining Midnight with Arbitrum finality to build a snappy racing loop with an onchain leaderboard.
 
 ## Technical challenges
 

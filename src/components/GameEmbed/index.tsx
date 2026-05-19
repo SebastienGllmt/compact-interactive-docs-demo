@@ -6,6 +6,7 @@ import styles from './styles.module.css';
 interface GameEmbedProps {
   slug: string;
   title: string;
+  src?: string;
   height?: number;
 }
 
@@ -24,21 +25,38 @@ function PostDate(): ReactNode {
   );
 }
 
-export default function GameEmbed({slug, title, height = 600}: GameEmbedProps): ReactNode {
-  const src = `https://example.com/games/${slug}`;
+export default function GameEmbed({
+  slug,
+  title,
+  src,
+  height = 600,
+}: GameEmbedProps): ReactNode {
+  const frameSrc = src ?? `https://example.com/games/${slug}`;
   return (
     <div className={styles.wrapper}>
       <div className={styles.label}>
-        <span>Play: {title}</span>
-        <PostDate />
+        <span className={styles.labelLeft}>
+          <span className={styles.labelTitle}>{title}</span>
+          <span className={styles.labelDot}>·</span>
+          <span className={styles.labelKind}>Live demonstration</span>
+        </span>
+        <span className={styles.labelRight}>
+          <span className={styles.labelStatus}>● PLAYABLE</span>
+          <span className={styles.labelDot}>·</span>
+          <PostDate />
+        </span>
       </div>
       <iframe
-        src={src}
+        src={frameSrc}
         title={`${title} game`}
         className={styles.frame}
         style={{height}}
         allow="fullscreen"
       />
+      <div className={styles.caption}>
+        <span className={styles.captionLeft}>click frame to play</span>
+        <span className={styles.captionRight}>how it was built ↓</span>
+      </div>
     </div>
   );
 }

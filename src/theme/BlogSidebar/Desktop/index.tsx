@@ -24,7 +24,7 @@ const ListComponent: BlogSidebarContentProps['ListComponent'] = ({items}) => {
 };
 
 function BlogSidebarDesktop({sidebar}: Props) {
-  const items = useVisibleBlogSidebarItems(sidebar.items);
+  const items = [...useVisibleBlogSidebarItems(sidebar.items)].reverse();
   return (
     <aside className={styles.aside}>
       <nav
@@ -35,7 +35,7 @@ function BlogSidebarDesktop({sidebar}: Props) {
           description: 'The ARIA label for recent posts in the blog sidebar',
         })}>
         <div className={clsx(styles.sidebarItemTitle, 'margin-bottom--sm')}>
-          {sidebar.title}
+          ◇ Games
         </div>
         <BlogSidebarContent
           items={items}
